@@ -1,12 +1,10 @@
-import java.io.*;
+package Easy1;
+
 import java.util.ArrayList;
 import java.util.List;
 
 import java.util.Scanner;
-import java.util.stream.IntStream;
 
-import static java.util.stream.Collectors.joining;
-import static java.util.stream.Collectors.toList;
 
 public class Solution {
 
